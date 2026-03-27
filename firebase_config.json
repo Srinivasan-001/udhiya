@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "smartpass-system-795ce",
+  "private_key_id": "7f1d4e806874fb88185e93bf424e8ea9494c188b",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDfQBXuxVvJAekM\nHN7OIy+oaXY0fNosiVLxxgXewGpHnC6tnZPNAiFQkOID70IsJguZs0qwg8ZiV5wi\nL7ZZoH+oA557OV2JZLFarOXNKuYoUafAQE9+1yikBhnyOcJ/DzX9hCDL0vae2LKz\nrmr3hdmqMPxZHSv1HMzICFsaI9bkph18eI7/4gwSYMEOFEIet/8d/hhOhiUzUrmF\n2UjMxOqpmnRLd+MV2E3o36cIXMSGCGs78afPTVpYbFofLg65Q+unes6vKDOJmWYN\npZWIC+iLnLc3DY+LrV3dN9R19mBT2M7WzhRpDqxZ5H2ZaaJ7X4g/k435NfJUo3HG\n5ToQRNnZAgMBAAECggEADHPrDUartiCBxvvQx0uR59lbHzYkJtYRnvwaXXia7Qvm\nlCddJFM1N8TfIJRO2v7TyJLmTIaLMTbdFhCWgbUYzc7G3y193NE1rd7FUj6NeEwG\nuQv1SzhV82FGPvtPEK6Q5sdhG3F08XsZq7ljzNMF508EcnWUuz9MIm/J4iFD5jzN\nq9myev0O4N8+9OKjfsK6PLR//K4c8IoI3us52BXajdNt7ieD+unmUAm0TeRv3Yqd\nwcOBpGLpc1v0cSupUWCTR8NLqtYDnmnZMV5SaOa4zMFjspTOvi3VU9HG5Pcbi8X3\nQJcpFirIsTj5yNDsJysH9D+qHzMPW7vA1Qitibd9gQKBgQD1szx4tp1gkmdtNoCG\ncv2t1lXbAmnnQG+2FIBIBoVc0qVPuBE9QR2gFZldwKVc/OXO8c0LU9JlqQ1GFeDM\nw5zuO9jFfYcBFkUWLZ2ZOTfPNklj2UHi51rvYbmG7zKL7PCVwv58TA3GTnxrXZtk\nWv8oKke9wLxREqs79JJXvly7WQKBgQDom+0mXwJzAkNXvK3jeM0Tof7elEJvOJgA\nSTSawVmRoE0Sm4K4UtesNdJfePuEEvQkkNqbG1XaEFMSzVLKb0zedh+M5ou6QmqV\nIt0429Kj+ZU57i17dwRAnsNhWpyK5/PNXmXhtVogH9xan4wsI+Ht5hIcFtA7+98V\nLTrDRPnCgQKBgQCOztr7HslidDYBWIhjnTqta8MDROfhLabAojHdq0ygox7KsyXy\nAIMDpQo7X9m9rpC0M/8F8nZ7+EJq1hSPb7MrFUXtpARwMU1+kozjnko9+kO18XVG\nOUq1kIuRTj6G7fT4VxorjNkExmGy1fmX3vwnkEuakwfh54P3mTPmJBMqIQKBgHXN\n2movfgcPI1oA9bQZjwsdZP4G6ip36AtlB95Eg/9LxxzgY3DEi/PsgjHWDNOT4c/P\nCNe7HVzGHbyM/hwGCFE2U75BWIypbF9Be/Z65hAjq97d8GzyFtY/UcYxZMy4snHV\nGBYaiZ1xZWEEIrKMLbUVayCMsUNfyVhpQrR4b2GBAoGBAJ4NJX917XNzpbmYtYaZ\nI3gxfCFbfiGC0P/CTZSaULDffltie+VZZieigzh9RIiaY7UrN5MJUH2ysv/D5+EV\nA9gTa3xMUXyNFKpQ8JuCGYRcr6f6jEROOhuz7Gw4/fS2N2bIkyBEkP1JgFX3cjoZ\nxERs9uxaZt9IoxEddMMigWOt\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@smartpass-system-795ce.iam.gserviceaccount.com",
+  "client_id": "111945519633699033366",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40smartpass-system-795ce.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
